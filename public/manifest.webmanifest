@@ -1,0 +1,14 @@
+{
+  "name": "Where's the Voice?",
+  "short_name": "VoiceFind",
+  "description": "Search inside WhatsApp voice notes by word.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071310",
+  "theme_color": "#081816",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
