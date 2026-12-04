@@ -1,0 +1,53 @@
+{
+  "name": "voicefind-whatsapp",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vinext build",
+    "start": "node scripts/preview.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@zip.js/zip.js": "2.8.60",
+    "jszip": "^3.10.1",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.70.2",
+    "@cloudflare/workers-types": "5.20261125.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.39",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "fake-indexeddb": "6.2.4",
+    "jsdom": "26.1.0",
+    "react-server-dom-webpack": "19.3.1",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "1.4.6",
+    "vite": "8.4.0",
+    "wrangler": "4.168.0"
+  },
+  "type": "module",
+  "displayName": "VoiceFind",
+  "overrides": {
+    "satori": {
+      "fflate": "0.7.5"
+    }
+  },
+  "description": "Find and replay Arabic voice notes in a WhatsApp export."
+}

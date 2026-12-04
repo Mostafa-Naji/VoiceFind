@@ -1,0 +1,73 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+*.tsbuildinfo
+/dist/
+/.wrangler/
+/.sites-runtime/
+/outputs/
+/work/
+
+# Local Worker secrets, credentials and private chat exports
+.dev.vars*
+*.key
+*.p12
+*.pfx
+*.zip
+_chat.txt
+WhatsApp Chat*.txt
+*.sqlite*
+.vinext/
+
+# Private audio, local credentials and test output
+.npmrc
+*.jks
+*.keystore
+*.db
+*.log
+credentials.json
+*.opus
+*.ogg
+*.mp3
+*.wav
+*.m4a
+*.amr
+*.webm
+*.aac
+*.mpeg
+*.mp4
+*.har
